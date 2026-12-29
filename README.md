@@ -14,6 +14,7 @@
 </a>
 
 <p>
+  <a href="https://adeel-rahman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Live%20Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:adeelrahman098@gmail.com"><img src="https://img.shields.io/badge/Email-adeelrahman098%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/adeelrahman098-dotcom"><img src="https://img.shields.io/badge/GitHub-adeelrahman098--dotcom-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
@@ -134,6 +135,7 @@ I'm especially drawn to collaborative work where **experimentation, clear docume
 </p>
 
 <p>
+  <a href="https://adeel-rahman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Live%20Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" /></a>
   <a href="mailto:adeelrahman098@gmail.com"><img src="https://img.shields.io/badge/Email-adeelrahman098%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Adeel Rahman" /></a>
   <a href="https://github.com/adeelrahman098-dotcom"><img src="https://img.shields.io/badge/GitHub-adeelrahman098--dotcom-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" /></a>
 </p>
